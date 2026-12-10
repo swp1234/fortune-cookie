@@ -11,7 +11,7 @@ function getShareUrl() {
 
 function preserveLanguageLinks() {
     var currentLang = getActiveLang();
-    var links = document.querySelectorAll('.related-card, a[href^="/soul-age/"], a[href^="/future-self/"], a[href^="/dream-fortune/"], a[href^="/life-in-numbers/"]');
+    var links = document.querySelectorAll('.related-card, a[href^="/soul-age/"], a[href^="/future-self/"], a[href^="/stress-check/"], a[href^="/life-in-numbers/"]');
     var base = (window.location.origin && window.location.origin !== 'null') ? window.location.origin : 'https://dopabrain.com';
     links.forEach(function(link) {
         var href = link.getAttribute('href');
