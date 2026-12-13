@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fortune-cookie-v2-storycard';
+const CACHE_NAME = 'fortune-cookie-v2-storycard-bridge225';
 const ASSETS = [
   '/fortune-cookie/',
   '/fortune-cookie/index.html',
